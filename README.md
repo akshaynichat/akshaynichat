@@ -14,9 +14,10 @@ Let’s connect, learn, and grow together—one repo at a time.
 You bring the snacks, I’ll bring the code 🍪💻
 
 ## 🌐 Socials 
-<a href="https://instagram.com/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://instagram.com/being_akshay12" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="being_akshay12" height="30" width="40" /></a>
+</p>
 
 ## 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
