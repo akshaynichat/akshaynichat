@@ -74,6 +74,3 @@ I use projects to practise analytical thinking, data cleaning, querying, visuali
 I believe good analysis is more than creating charts. It is about asking the right questions, checking the quality of the data, finding useful patterns, and explaining what those patterns mean for the business.
 
 Thanks for visiting my GitHub profile! Feel free to explore my repositories and follow my learning journey. 🚀
-"""
-out = Path("/mnt/data/README.md")
-
