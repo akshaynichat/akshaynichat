@@ -6,7 +6,7 @@ Hi, I'm Akshay Nichat 👋 I’m so glad you’re here!
 Welcome to my little corner of GitHub!
 I’m passionate about growing in my career, picking up new tech skills, and making work life a little less overwhelming (and a lot more fun). Here, you'll find:
 
-- 📊 Interested in **Data Analytics, Business Intelligence, and Data Science**
+- 📊 **Data Analytics, Business Intelligence, and Data Science**
 - 🧠 Learning and practising **Python, SQL, statistics, and data visualization**
 - 📈 Building interactive dashboards and exploring real-world datasets
 - 🌱 Focused on continuous learning and sharing my work through GitHub
