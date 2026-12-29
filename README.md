@@ -55,22 +55,4 @@ You bring the snacks, I’ll bring the code 🍪💻
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ---
-
-## 📂 Projects & Portfolio
-
-I use projects to practise analytical thinking, data cleaning, querying, visualization, and communicating insights.
-
-| Project | Tools | What it explores |
-|---|---|---|
-| **Tableau Dashboard Project** | Tableau | Interactive visual analysis, business trends, and dashboard storytelling |
-| **Banking Operations Performance Dashboard** | Power BI, Excel | Operational KPIs, performance tracking, and reporting |
-| **Customer Support & SLA Analysis** | SQL, Power BI | Customer support trends, SLA performance, and service insights |
-| **Sales & Customer Analysis** | Excel, SQL | Sales performance, customer behaviour, and business metrics |
-
-> Add the URL of each project repository to this table as you publish the projects.
-
-## 💡 My Approach
-
-I believe good analysis is more than creating charts. It is about asking the right questions, checking the quality of the data, finding useful patterns, and explaining what those patterns mean for the business.
-
-Thanks for visiting my GitHub profile! Feel free to explore my repositories and follow my learning journey. 🚀
+Thanks for visiting my GitHub profile .🚀
